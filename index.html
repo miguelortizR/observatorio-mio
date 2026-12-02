@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatorio MIO · El Pulso de la Ciudad</title>
+<style>
+  :root{--ink:#0A1628;--heading:#102C50;--muted:#5B6B80;--blue:#0064B9;--band:#EBF3FA;--line:#D9E2EE;--canvas:#F4F7FB;--surface:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--canvas);color:var(--ink);font-family:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.5}
+  a{color:inherit}
+  .top{height:6px;background:var(--blue)}
+  main{max-width:1080px;margin:0 auto;padding:56px 24px 80px}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:46px}
+  .brand img{height:44px;width:auto}
+  .brand b{display:block;font-size:15px;color:var(--heading)}
+  .brand span{font-size:12px;color:var(--muted)}
+  h1{font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;color:var(--heading)}
+  .lead{font-size:18px;color:var(--muted);max-width:64ch;margin:0 0 38px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px 24px 20px;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+  .card:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 12px 30px rgba(10,22,40,.08)}
+  .card small{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.12em;color:var(--muted);margin-bottom:10px}
+  .card h2{font-size:21px;margin:0 0 8px;color:var(--heading);letter-spacing:-.015em}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .card .cta{margin-top:18px;font-size:13px;font-weight:700;color:var(--blue)}
+  footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+  @media (max-width:760px){.grid{grid-template-columns:1fr}main{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<main>
+  <div class="brand">
+    <img src="assets/logo-mio.png" alt="MIO">
+    <div><b>SITM-MIO · Metro Cali S.A.</b><span>Oficina de Evaluación de la Operación</span></div>
+  </div>
+  <h1>El Pulso de la Ciudad</h1>
+  <p class="lead">Usos pagados, kilómetros, puntualidad y flota del sistema MIO, con la Cinta de validaciones GPS y una presentación ejecutiva. Todo abre directo en el navegador, sin instalar nada.</p>
+  <div class="grid">
+    <a class="card" href="propuesta2.html">
+      <small>TABLERO INTERACTIVO</small>
+      <h2>Propuesta 2 · El Pulso de la Ciudad</h2>
+      <p>Cinta de 20 fotogramas, Generales, Estaciones, Pretroncales, Alimentadoras y Kilómetros.</p>
+      <span class="cta">Abrir tablero →</span>
+    </a>
+    <a class="card" href="presentacion.html">
+      <small>PRESENTACIÓN + TABLERO</small>
+      <h2>Presentación al Final · Propuesta 2</h2>
+      <p>21 diapositivas con los hallazgos y el tablero completo al final, en un solo archivo.</p>
+      <span class="cta">Abrir presentación →</span>
+    </a>
+  </div>
+  <footer>Fuente: Operación MIO · Metro Cali S.A. · Uso institucional.</footer>
+</main>
+</body>
+</html>
