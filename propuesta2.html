@@ -674,19 +674,18 @@ body.l-control .sidebar{padding:16px 14px;gap:18px}
     <button class="close-x" id="close-method" aria-label="Cerrar">×</button>
   </div>
   <div class="dlg-body">
-    <p>Las cifras se calculan en el ETL y se verifican contra el reporte <code>IndicadoresRutasMIO2026.pbix</code>. Cada métrica conserva la definición del modelo original.</p>
     <table>
-      <thead><tr><th>Métrica</th><th>Fórmula</th><th>Fuente</th></tr></thead>
+      <thead><tr><th>Métrica</th><th>Fórmula</th></tr></thead>
       <tbody>
-        <tr><td>Usos pagos / día</td><td><code>Σ usos ÷ nº de días</code></td><td>01.ConsolidadoDetalladosDiaUsos.csv</td></tr>
-        <tr><td>IPK</td><td><code>Σ usos ÷ Σ km ejecutados</code></td><td>Usos · 01.KmsEJE_PSO_Dia.csv</td></tr>
-        <tr><td>Cumplimiento PSO</td><td><code>Σ km ejecutados ÷ Σ km programados</code></td><td>01.KmsEJE_PSO_Dia.csv</td></tr>
-        <tr><td>Puntualidad</td><td><code>Σ viajes puntuales ÷ Σ viajes medidos</code></td><td>01.PuntualidadDetallada.csv</td></tr>
-        <tr><td>Kms COT / día</td><td><code>Σ km ejecutados ÷ nº de días</code></td><td>01.kmsEjecutadosCOTTipologia.csv</td></tr>
-        <tr><td>Cumplimiento COT</td><td><code>Σ km ejecutados ÷ Σ km programados</code></td><td>COT ejecutado · programado</td></tr>
+        <tr><td>Usos pagos / día</td><td><code>Σ usos ÷ nº de días</code></td></tr>
+        <tr><td>IPK</td><td><code>Σ usos ÷ Σ km ejecutados</code></td></tr>
+        <tr><td>Cumplimiento PSO</td><td><code>Σ km ejecutados ÷ Σ km programados</code></td></tr>
+        <tr><td>Puntualidad</td><td><code>Σ viajes puntuales ÷ Σ viajes medidos</code></td></tr>
+        <tr><td>Kms COT / día</td><td><code>Σ km ejecutados ÷ nº de días</code></td></tr>
+        <tr><td>Cumplimiento COT</td><td><code>Σ km ejecutados ÷ Σ km programados</code></td></tr>
       </tbody>
     </table>
-    <p class="dlg-note"><b>Nota de lectura:</b> en la fuente de usos, la columna «RUTA» mezcla códigos de ruta, nombres de estación y salidas. Aquí se separó en ruta y punto: 61,1 % del volumen corresponde a estaciones y 38,7 % a rutas. Por eso los totales de una vista por estación no coinciden con el total del sistema.</p>
+    <p class="dlg-note"><b>Nota de lectura:</b> en los datos de usos, la columna «RUTA» mezcla códigos de ruta, nombres de estación y salidas. Aquí se separó en ruta y punto: 61,1 % del volumen corresponde a estaciones y 38,7 % a rutas. Por eso los totales de una vista por estación no coinciden con el total del sistema.</p>
     <p>Semana ISO (lunes a domingo). Día tipo: <code>HAB</code> laboral, <code>SAB</code> sábado, <code>FES</code> domingo o festivo. Los festivos provienen de un calendario versionado (2022–2026).</p>
   </div>
 </dialog>
