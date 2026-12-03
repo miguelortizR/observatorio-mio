@@ -244,7 +244,7 @@ body.t-oscuro .slide::after,body.t-medianoche .slide::after{background-image:url
 .v32-client-core::after{content:'';position:absolute;right:-20px;top:50%;width:20px;height:1.5px;background:var(--wire)}
 .v32-client-core b{color:var(--gold)}
 .v32-data-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:10px}
-.v32-data-col h3{display:flex;align-items:center;gap:11px;font-size:clamp(13px,1.3vw,16px);letter-spacing:.02em;color:var(--heading);margin:0 0 6px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.v32-data-col h3{display:flex;align-items:center;gap:11px;font-size:clamp(13px,1.3vw,16px);letter-spacing:.04em;text-transform:uppercase;color:var(--heading);margin:0 0 6px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
 .v32-ico{width:42px;height:42px;flex:0 0 42px;color:var(--blue)}
 .v32-ico .gold{stroke:var(--gold)}
 .v32-data-col .row{display:flex;justify-content:space-between;gap:8px;padding:7.5px 0;border-bottom:1px solid var(--border);font-size:12px;color:var(--secondary);line-height:1.25}
@@ -406,59 +406,49 @@ body.s-panel .v32-cover .inner{background:transparent;border:0;box-shadow:none;p
 
   <section class="slide">
     <div class="inner">
-      <p class="v32-kicker fade">LO QUE EL TERRITORIO CUENTA:</p>
-      <h1 class="v32-data-title fade d1">Los datos diarios que <em>capturamos</em>.</h1>
-      <p class="v32-data-sub fade d2">Tecnología, recaudo, operación y seguridad.</p>
-      <div class="v32-data2 fade d2">
-        <div class="v32-data-block">
+      <div class="v32-head">
+        <div><p class="v32-kicker fade">LO QUE EL TERRITORIO CUENTA:</p><h1 class="fade d1">Los datos diarios<br>que <em>capturamos</em>.</h1></div>
+        <p class="v32-quote fade d2">La operación deja una huella medible todos los días.</p>
+      </div>
+      <div class="v32-data-grid fade d2">
+        <div class="v32-data-col">
           <h3><svg class="v32-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.6"/><path d="M7.5 12.5V9.5M11.5 12.5V7.5M15.5 12.5v-2"/><path d="M9 20h6M12 16.5V20"/></svg>Tecnología y datos</h3>
-          <div class="v32-data-table">
-            <div class="row"><span>Datagramas</span><b>2.085.577</b></div>
-            <div class="row"><span>GTFS Realtime</span><b>1.134.000</b></div>
-            <div class="row"><span>Protocolo operacional</span><b>71.490</b></div>
-            <div class="row"><span>Casos bitácora</span><b>2.464</b></div>
-          </div>
+          <div class="row"><span>Datagramas</span><b>2.085.577</b></div>
+          <div class="row"><span>GTFS Realtime</span><b>1.134.000</b></div>
+          <div class="row"><span>Protocolo operacional</span><b>71.490</b></div>
+          <div class="row"><span>Casos bitácora</span><b>2.464</b></div>
         </div>
-        <div class="v32-data-block">
+        <div class="v32-data-col">
           <h3><svg class="v32-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="15" height="11" rx="1.6"/><path d="M2.5 9h15"/><path d="M17.5 8.5c1.3 1 1.3 2.2 0 3.2M19.8 7c2.1 1.8 2.1 4.2 0 6"/></svg>Recaudo y uso</h3>
-          <div class="v32-data-table">
-            <div class="row"><span>Usos pagos</span><b>289.211</b></div>
-            <div class="row"><span>Recargas</span><b>104.194</b></div>
-            <div class="row"><span>Integraciones</span><b>18.374</b></div>
-            <div class="row"><span>Usos EMV</span><b>18.103</b></div>
-            <div class="row"><span>Viajes</span><b>17.313</b></div>
-            <div class="row"><span>Validadores</span><b>1.052</b></div>
-            <div class="row"><span>POS</span><b>100</b></div>
-            <div class="row"><span>Máquinas de recarga</span><b>109</b></div>
-          </div>
+          <div class="row"><span>Usos pagos</span><b>289.211</b></div>
+          <div class="row"><span>Recargas</span><b>104.194</b></div>
+          <div class="row"><span>Integraciones</span><b>18.374</b></div>
+          <div class="row"><span>Usos EMV</span><b>18.103</b></div>
+          <div class="row"><span>Viajes</span><b>17.313</b></div>
+          <div class="row"><span>Validadores</span><b>1.052</b></div>
+          <div class="row"><span>POS</span><b>100</b></div>
+          <div class="row"><span>Máquinas de recarga</span><b>109</b></div>
         </div>
-        <div class="v32-data-block">
+        <div class="v32-data-col">
           <h3><svg class="v32-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="14" rx="2"/><path d="M4 10h16"/><circle cx="7.5" cy="13.5" r="1.2"/><circle cx="16.5" cy="13.5" r="1.2"/><path d="M7 17.5V20M17 17.5V20"/></svg>Operación</h3>
-          <div class="v32-data-table">
-            <div class="row"><span>Kilómetros</span><b>110.224</b></div>
-            <div class="row"><span>Estaciones</span><b>77</b></div>
-            <div class="row"><span>Terminales</span><b>8</b></div>
-            <div class="row"><span>Buses</span><b>673</b></div>
-            <div class="row"><span>Conductores</span><b>1.481</b></div>
-          </div>
+          <div class="row"><span>Kilómetros</span><b>110.224</b></div>
+          <div class="row"><span>Estaciones</span><b>77</b></div>
+          <div class="row"><span>Terminales</span><b>8</b></div>
+          <div class="row"><span>Buses</span><b>673</b></div>
+          <div class="row"><span>Conductores</span><b>1.481</b></div>
         </div>
-        <div class="v32-data-block">
+        <div class="v32-data-col">
           <h3><svg class="v32-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="rgba(0,100,185,.08)" d="M12 2.8l7 2.9v5c0 4.6-3 7.7-7 9.3-4-1.6-7-4.7-7-9.3v-5z"/><path class="gold" d="M8.8 11.8l2.2 2.2 4.2-4.4"/></svg>Seguridad y atención</h3>
-          <div class="v32-data-table">
-            <div class="row"><span>PQRS</span><b>177</b></div>
-            <div class="row"><span>Llamadas</span><b>149</b></div>
-            <div class="row"><span>Llamadas</span><b>300</b></div>
-            <div class="row"><span>Guardas de seguridad</span><b>97</b></div>
-            <div class="row"><span>Supervisores de seguridad</span><b>13</b></div>
-            <div class="row"><span>Cámaras estaciones</span><b>277</b></div>
-            <div class="row"><span>Cámaras buses</span><b>1.839</b></div>
-          </div>
+          <div class="row"><span>PQRS</span><b>177</b></div>
+          <div class="row"><span>Llamadas</span><b>149</b></div>
+          <div class="row"><span>Llamadas</span><b>300</b></div>
+          <div class="row"><span>Guardas de seguridad</span><b>97</b></div>
+          <div class="row"><span>Supervisores de seguridad</span><b>13</b></div>
+          <div class="row"><span>Cámaras estaciones</span><b>277</b></div>
+          <div class="row"><span>Cámaras buses</span><b>1.839</b></div>
         </div>
       </div>
-      <div class="v32-data-foot-row fade d3">
-        <span class="v32-data-foot">APRENDER Y SOSTENER</span>
-        <span class="v32-data-source">Fuente: Metro Cali</span>
-      </div>
+      <p class="v32-data-foot fade d3">APRENDER Y SOSTENER</p>
     </div>
   </section>
 
